@@ -1,0 +1,17 @@
+HarborCore.exe is a modified version of the PSP emulator PPSSPP 2.0.2, changed
+in December 2026. Copyright (c) 2012- PPSSPP Project, Henrik Rydgard and
+contributors. It is free software under the GNU GPL, version 2.0 or later (see
+LICENSE.txt), and comes with no warranty. This is not an official PPSSPP build.
+PocketHarbor.exe is a separate program, also under the GPL 2.0 or later.
+
+SOURCE CODE
+HarborCore: get PPSSPP v2.0.2 and its submodules, then add our changes:
+  git clone --branch v2.0.2 --recurse-submodules https://github.com/hrydgard/ppsspp
+  cd ppsspp && git apply --binary path/to/System/source/harbor-core.patch
+Build it with CMake, Ninja and llvm-mingw 20261215:
+  cmake -G Ninja -DCMAKE_BUILD_TYPE=Release -DUSE_DISCORD=OFF
+        -DCMAKE_TOOLCHAIN_FILE=mingw.cmake -DCMAKE_EXE_LINKER_FLAGS=-static
+(mingw.cmake is in System/source; change the paths in it to match yours.)
+PocketHarbor: System/source/app.zip, built with Go 1.27.
+
+If you give this app to anyone, include this whole System folder.

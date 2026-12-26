@@ -1,0 +1,18 @@
+# Never commit games, saves, settings or built programs
+*.iso
+*.cso
+*.chd
+*.pbp
+*.PBP
+*.bin
+*.ppst
+*.ppsspp
+*.exe
+*.zip
+/Games/
+/Saves/
+/data/
+/System/
+SAVEDATA/
+PPSSPP_STATE/
+settings.json

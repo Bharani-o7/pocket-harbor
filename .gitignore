@@ -1,0 +1,20 @@
+# Only the app and its source code go to GitHub.
+# Games, saves, settings and browser data stay on this PC.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/Pocket Harbor/
+/Pocket Harbor/*
+!/Pocket Harbor/PocketHarbor.exe
+!/Pocket Harbor/README.txt
+!/Pocket Harbor/System/
+!/Pocket Harbor/GitHub/
+/Pocket Harbor/System/core/memstick/
+*.iso
+*.cso
+*.chd
+*.pbp
+*.PBP
+*.ppst
